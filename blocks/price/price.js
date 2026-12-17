@@ -1,7 +1,7 @@
 import { readBlockConfig } from '../../scripts/aem.js';
 
 // Pega aquí el endpoint que devuelve `aio api-mesh:describe`
-const MESH_ENDPOINT = 'https://24244-pdppricepoc-stage.adobeioruntime.net/graphql';
+const MESH_ENDPOINT = 'https://edge-sandbox-graph.adobe.io/api/f8c351a7-1489-4758-8596-2894b7691426/graphql';
 
 const QUERY = `query Price($sku: String) {
   productPrice(sku: $sku) { sku price currency source ttlSeconds quoteId }
